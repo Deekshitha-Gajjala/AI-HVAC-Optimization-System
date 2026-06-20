@@ -1,0 +1,29 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+build/
+
+# Environment files
+.env
+
+# AI Models
+*.pth
+*.pt
+*.onnx
+*.h5
+
+# DM Count Models
+raspberry-pi-export/dm-count/pretrained_models/
+
+# Logs
+*.log
+(
+0.15)
+30
+track.stop())
+{

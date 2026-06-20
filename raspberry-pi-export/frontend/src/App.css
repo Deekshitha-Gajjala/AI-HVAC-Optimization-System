@@ -1,0 +1,225 @@
+body {
+  margin: 0;
+  background: #0f172a;
+  color: white;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.dashboard {
+  padding: 30px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  color: #38bdf8;
+  margin-bottom: 5px;
+}
+
+.header p {
+  color: #94a3b8;
+}
+
+.status-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.status-card {
+  background: #1e293b;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+}
+
+.status-card p {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.environment-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.panel {
+  background: #1e293b;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.panel-grid {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.panel input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: white;
+  margin-top: 8px;
+}
+
+.panel button {
+  margin-top: 20px;
+  background: #38bdf8;
+  color: #0f172a;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.panel button:hover {
+  background: #22c55e;
+}
+
+.metric p {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.decision-panel {
+  background: #1e293b;
+  border-radius: 15px;
+  padding: 25px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.recommend-temp {
+  font-size: 60px;
+  color: #38bdf8;
+  font-weight: bold;
+}
+
+.chart-panel {
+  background: #1e293b;
+  border-radius: 15px;
+  padding: 20px;
+  margin-top: 20px;
+}
+.camera-panel {
+  background: #1e293b;
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.camera-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 320px;
+  gap: 16px;
+}
+
+.video-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 680px;
+}
+
+.camera-video {
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+  background: #000;
+}
+
+.camera-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.camera-count-badge {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  background: rgba(15, 23, 42, 0.88);
+  color: #a5f3fc;
+  padding: 10px 14px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.camera-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.camera-actions button {
+  background: #38bdf8;
+  color: #0f172a;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.camera-actions button:hover {
+  background: #22c55e;
+}
+
+.camera-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.camera-loading {
+  color: #a5f3fc;
+  margin-top: 8px;
+}
+
+.camera-status,
+.camera-error {
+  margin-top: 16px;
+  color: #cbd5e1;
+  text-align: left;
+}
+
+.camera-error {
+  color: #fda4af;
+}
+
+.decision-details {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.decision-details p {
+  margin: 8px 0;
+  font-size: 16px;
+}
+.decision-reasons {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.decision-reasons ul {
+  padding-left: 20px;
+}
+
+.decision-reasons li {
+  margin: 6px 0;
+}
